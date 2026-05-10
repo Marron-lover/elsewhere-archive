@@ -273,6 +273,12 @@ section:not(.hero) {
   font-size: 30px;
 }
 
+.research-note {
+  max-width: 420px;
+  margin-top: 24px;
+  font-size: 16px;
+}
+
 .section-heading {
   max-width: 780px;
   margin-bottom: 34px;
