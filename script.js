@@ -114,11 +114,13 @@ function renderQuestions() {
           <h3>${escapeHTML(item.question)}</h3>
           <p>${escapeHTML(item.context)}</p>
           ${renderAnswers(item.answers)}
-          <div class="question-meta">
-            <span>${stageLabels[item.stage]}</span>
-            <span>${item.answers.length} lived answers</span>
+          <div class="question-actions">
+            <div class="question-meta">
+              <span>${stageLabels[item.stage]}</span>
+              <span>${item.answers.length} lived answers</span>
+            </div>
+            <button class="text-button answer-toggle" type="button">Answer question</button>
           </div>
-          <button class="text-button answer-toggle" type="button">Answer question</button>
           <form class="answer-form">
             <label>
               Your answer

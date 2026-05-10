@@ -368,11 +368,18 @@ section:not(.hero) {
   line-height: 1.25;
 }
 
+.question-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 22px;
+}
+
 .question-meta {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 18px;
   color: var(--muted);
   font-size: 13px;
 }
@@ -402,8 +409,8 @@ section:not(.hero) {
 .answer-form {
   display: none;
   gap: 10px;
-  margin-top: 16px;
-  padding-top: 16px;
+  margin-top: 20px;
+  padding-top: 20px;
   border-top: 1px solid var(--line);
 }
 
@@ -635,6 +642,11 @@ form .button {
 
   .story-card {
     min-height: 310px;
+  }
+
+  .question-actions {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .site-footer {
