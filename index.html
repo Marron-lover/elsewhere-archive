@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elsewhere Archive | International Student Stories</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Elsewhere Archive home">
+        <span class="brand-mark">EA</span>
+        <span>Elsewhere Archive</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#stories">Stories</a>
+        <a href="#questions">Questions</a>
+        <a href="#locals">For locals</a>
+        <a href="#post">Post</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img
+          class="hero-image"
+          src="assets/hero-students.png"
+          alt="International students studying and sharing food in a university courtyard"
+        />
+        <div class="hero-copy reveal">
+          <p class="kicker">International students are migrants too</p>
+          <h1>A living magazine of study, movement, and making a home elsewhere.</h1>
+          <p>
+            A story-first platform where students record the small evidence of migration:
+            visa anxiety, rented rooms, translated jokes, remittances, loneliness, care,
+            and the friendships that make arrival possible.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#post">Share a story</a>
+            <a class="button ghost" href="#questions">Ask the room</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="positioning reveal" aria-labelledby="positioning-title">
+        <div>
+          <p class="section-label">The distinction</p>
+          <h2 id="positioning-title">Not another feed. A migrant memory infrastructure.</h2>
+        </div>
+        <div class="positioning-grid">
+          <article>
+            <span>01</span>
+            <h3>Stories carry context</h3>
+            <p>
+              Every post is anchored by migration tags: first arrival, money, language,
+              belonging, work, housing, study pressure, family distance, and border rules.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Questions follow the arrival journey</h3>
+            <p>
+              Newcomer questions are grouped by moments instead of trending noise:
+              before landing, first month, first semester, crisis, and staying connected.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Local students have a role</h3>
+            <p>
+              Locals can read guided story paths and answer reflection prompts, turning
+              empathy into specific campus knowledge rather than generic sympathy.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="stories-section reveal" id="stories" aria-labelledby="stories-title">
+        <div class="section-heading">
+          <p class="section-label">Story room</p>
+          <h2 id="stories-title">Four editor's-pick placeholders for your final stories</h2>
+          <p>
+            Replace these with your four real examples later. The structure is already
+            ready for free posting, but the homepage keeps the strongest stories curated
+            like a small magazine.
+          </p>
+        </div>
+
+        <div class="story-controls" aria-label="Story filters">
+          <button class="filter-chip active" type="button" data-filter="all">All</button>
+          <button class="filter-chip" type="button" data-filter="arrival">Arrival</button>
+          <button class="filter-chip" type="button" data-filter="belonging">Belonging</button>
+          <button class="filter-chip" type="button" data-filter="money">Money</button>
+          <button class="filter-chip" type="button" data-filter="language">Language</button>
+        </div>
+
+        <div class="story-grid" id="storyGrid">
+          <article class="story-card featured" data-tags="arrival belonging">
+            <p class="tagline">Arrival / Belonging</p>
+            <h3>Story placeholder 01: The room I learned to call mine</h3>
+            <p>
+              A student arrives with two suitcases, a temporary lease, and a family group
+              chat that never sleeps. This slot will become one of your four final stories.
+            </p>
+            <footer>
+              <span>Undergraduate · First semester</span>
+              <button type="button" class="text-button">Open</button>
+            </footer>
+          </article>
+          <article class="story-card" data-tags="money work">
+            <p class="tagline">Money / Work</p>
+            <h3>Story placeholder 02: Counting dollars in two currencies</h3>
+            <p>
+              A narrative about rent, part-time work, exchange rates, and the quiet pressure
+              of not wanting to worry family back home.
+            </p>
+            <footer>
+              <span>Postgraduate · Part-time work</span>
+              <button type="button" class="text-button">Open</button>
+            </footer>
+          </article>
+          <article class="story-card" data-tags="language belonging">
+            <p class="tagline">Language / Belonging</p>
+            <h3>Story placeholder 03: The joke I understood too late</h3>
+            <p>
+              A campus-life story about accents, classroom confidence, translation fatigue,
+              and the small relief of being understood without performing.
+            </p>
+            <footer>
+              <span>Exchange student · Tutorials</span>
+              <button type="button" class="text-button">Open</button>
+            </footer>
+          </article>
+          <article class="story-card" data-tags="arrival family">
+            <p class="tagline">Family / Distance</p>
+            <h3>Story placeholder 04: Sunday dinner over a cracked screen</h3>
+            <p>
+              A reflective piece on care across time zones, homesickness, obligation, and
+              the way study migration rearranges family intimacy.
+            </p>
+            <footer>
+              <span>PhD student · Long distance</span>
+              <button type="button" class="text-button">Open</button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="questions-section reveal" id="questions" aria-labelledby="questions-title">
+        <div class="section-heading compact">
+          <p class="section-label">Question exchange</p>
+          <h2 id="questions-title">Ask by moment, answer from lived experience</h2>
+        </div>
+        <div class="journey-tabs" role="tablist" aria-label="Arrival journey moments">
+          <button class="journey-tab active" type="button" data-stage="before">Before landing</button>
+          <button class="journey-tab" type="button" data-stage="month">First month</button>
+          <button class="journey-tab" type="button" data-stage="semester">First semester</button>
+          <button class="journey-tab" type="button" data-stage="crisis">When stuck</button>
+        </div>
+        <div class="qa-layout">
+          <div class="question-list" id="questionList" aria-live="polite"></div>
+          <form class="question-form" id="questionForm">
+            <h3>Post a newcomer question</h3>
+            <label>
+              Question
+              <input name="question" required maxlength="120" placeholder="What do you wish someone explained earlier?" />
+            </label>
+            <label>
+              Moment
+              <select name="stage">
+                <option value="before">Before landing</option>
+                <option value="month">First month</option>
+                <option value="semester">First semester</option>
+                <option value="crisis">When stuck</option>
+              </select>
+            </label>
+            <label>
+              Context
+              <textarea name="context" rows="4" maxlength="260" placeholder="Add enough detail for a useful answer."></textarea>
+            </label>
+            <button class="button primary" type="submit">Publish question</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="locals-section reveal" id="locals" aria-labelledby="locals-title">
+        <div class="local-copy">
+          <p class="section-label">For local students</p>
+          <h2 id="locals-title">Read beyond the label “international student”.</h2>
+          <p>
+            The local-facing path turns stories into discussion prompts for classes, clubs,
+            and peer mentoring. It keeps the migrant theme visible by asking what changes
+            when study is also border-crossing, family negotiation, and settlement work.
+          </p>
+        </div>
+        <div class="prompt-stack">
+          <article>
+            <span>Classroom</span>
+            <p>What support is invisible until you have to navigate it in a second language?</p>
+          </article>
+          <article>
+            <span>Friendship</span>
+            <p>What small invitation could lower the social cost of joining local student life?</p>
+          </article>
+          <article>
+            <span>Policy</span>
+            <p>Which campus rules assume stable housing, family proximity, or local knowledge?</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="post-section reveal" id="post" aria-labelledby="post-title">
+        <div class="section-heading compact">
+          <p class="section-label">Open posting</p>
+          <h2 id="post-title">Add a story to the archive</h2>
+          <p>
+            Draft posts appear instantly on this prototype page and save in your browser.
+            Later this can connect to a database, moderation queue, and consent settings.
+          </p>
+        </div>
+        <form class="story-form" id="storyForm">
+          <label>
+            Title
+            <input name="title" required maxlength="90" placeholder="Give the moment a title" />
+          </label>
+          <label>
+            Migration lens
+            <select name="tag">
+              <option value="arrival">Arrival</option>
+              <option value="belonging">Belonging</option>
+              <option value="money">Money</option>
+              <option value="language">Language</option>
+            </select>
+          </label>
+          <label class="wide">
+            Story excerpt
+            <textarea name="excerpt" required rows="5" maxlength="420" placeholder="Tell one scene, not your whole life. What happened? What did it reveal about studying elsewhere?"></textarea>
+          </label>
+          <button class="button primary" type="submit">Add to stories</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Elsewhere Archive · FASS3999 migrant project prototype</p>
+      <p>Built around international students as a migrant subgroup, with consent-aware storytelling at the centre.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
