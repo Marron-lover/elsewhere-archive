@@ -95,7 +95,12 @@
         </div>
 
         <div class="story-grid" id="storyGrid">
-          <article class="story-card featured" data-tags="arrival belonging">
+          <article
+            class="story-card featured"
+            data-tags="arrival belonging"
+            data-meta="Undergraduate · First semester"
+            data-full-story="I arrived with two suitcases and a temporary lease saved as a screenshot. For the first week, the room felt less like home than a place where I charged my phone and counted the hours until my family woke up. The first object I bought was not furniture but a rice cooker, because I wanted one routine that did not need translation. This placeholder story is designed to show how a personal scene can still speak to migration: housing insecurity, family distance, unfamiliar systems, and the slow work of belonging."
+          >
             <p class="tagline">Arrival / Belonging</p>
             <h3>Story placeholder 01: The room I learned to call mine</h3>
             <p>
@@ -107,7 +112,12 @@
               <button type="button" class="text-button">Open</button>
             </footer>
           </article>
-          <article class="story-card" data-tags="money work">
+          <article
+            class="story-card"
+            data-tags="money work"
+            data-meta="Postgraduate · Part-time work"
+            data-full-story="Every price had two meanings: what it cost here, and what it became after I converted it in my head. Rent, groceries, transport, textbooks, a coffee after class. I wanted to seem independent, but I also wanted my family to know their sacrifice was being respected. This placeholder can later become a real story about study migration as an economic relationship between countries, currencies, families, and campus life."
+          >
             <p class="tagline">Money / Work</p>
             <h3>Story placeholder 02: Counting dollars in two currencies</h3>
             <p>
@@ -119,7 +129,12 @@
               <button type="button" class="text-button">Open</button>
             </footer>
           </article>
-          <article class="story-card" data-tags="language belonging">
+          <article
+            class="story-card"
+            data-tags="language belonging"
+            data-meta="Exchange student · Tutorials"
+            data-full-story="The tutorial laughed before I understood the joke. Nothing cruel happened, but my body reacted as if I had been locked outside a room. Later, someone explained it kindly, and the explanation mattered less than the fact that they noticed. This placeholder points toward stories about language fatigue, confidence, accents, and the hidden labour of trying to sound like yourself in another place."
+          >
             <p class="tagline">Language / Belonging</p>
             <h3>Story placeholder 03: The joke I understood too late</h3>
             <p>
@@ -131,7 +146,12 @@
               <button type="button" class="text-button">Open</button>
             </footer>
           </article>
-          <article class="story-card" data-tags="arrival family">
+          <article
+            class="story-card"
+            data-tags="arrival family"
+            data-meta="PhD student · Long distance"
+            data-full-story="Sunday dinner became a video call balanced against a water bottle. I learned the delay in my mother's voice, the ceiling fan in my old room, the way everyone avoided saying they missed me too much. Migration did not cut family ties; it stretched them across time zones and made ordinary care technical. This placeholder is for a story about distance, obligation, and the emotional infrastructure of study overseas."
+          >
             <p class="tagline">Family / Distance</p>
             <h3>Story placeholder 04: Sunday dinner over a cracked screen</h3>
             <p>
@@ -245,6 +265,14 @@
       <p>Elsewhere Archive · FASS3999 migrant project prototype</p>
       <p>Built around international students as a migrant subgroup, with consent-aware storytelling at the centre.</p>
     </footer>
+
+    <dialog class="story-modal" id="storyModal">
+      <button class="modal-close" type="button" aria-label="Close story">Close</button>
+      <p class="tagline" id="modalTag"></p>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-meta" id="modalMeta"></p>
+      <p id="modalBody"></p>
+    </dialog>
 
     <script src="script.js"></script>
   </body>
