@@ -164,14 +164,14 @@ document.querySelector("#storyForm").addEventListener("submit", (event) => {
   const story = document.createElement("article");
   story.className = "story-card";
   story.dataset.tags = tag;
-  story.dataset.meta = "Community post · Draft";
+  story.dataset.meta = "Community story";
   story.dataset.fullStory = form.get("excerpt").trim();
   story.innerHTML = `
     <p class="tagline">${tagLabels[tag]}</p>
     <h3>${escapeHTML(form.get("title").trim())}</h3>
     <p>${escapeHTML(form.get("excerpt").trim())}</p>
     <footer>
-      <span>Community post · Draft</span>
+      <span>Community story</span>
       <button type="button" class="text-button">Open</button>
     </footer>
   `;
@@ -244,7 +244,7 @@ function normalizeQuestions(items) {
     answers: Array.isArray(item.answers)
       ? item.answers
       : Array.from({ length: Number(item.answers) || 0 }, (_, index) =>
-          index === 0 ? "Earlier community answer placeholder." : `Community answer ${index + 1}.`
+          index === 0 ? "Earlier community answer." : `Community answer ${index + 1}.`
         ),
   }));
 }
