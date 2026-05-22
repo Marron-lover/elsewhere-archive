@@ -10,6 +10,7 @@ const tagLabels = {
   belonging: "Belonging",
   money: "Money",
   language: "Language",
+  visa: "Visa uncertainty",
 };
 
 const seedQuestions = [
